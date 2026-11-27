@@ -1,0 +1,102 @@
+[
+  {
+    "case": "Valid transaction",
+    "expected": "200 scored",
+    "status": 200,
+    "detail": []
+  },
+  {
+    "case": "Missing feature (V5)",
+    "expected": "422 rejected",
+    "status": 422,
+    "detail": "validation error"
+  },
+  {
+    "case": "Null value",
+    "expected": "422 rejected",
+    "status": 422,
+    "detail": "validation error"
+  },
+  {
+    "case": "String instead of number",
+    "expected": "422 rejected",
+    "status": 422,
+    "detail": "validation error"
+  },
+  {
+    "case": "Negative amount",
+    "expected": "422 rejected",
+    "status": 422,
+    "detail": "validation error"
+  },
+  {
+    "case": "Unknown extra field",
+    "expected": "422 rejected",
+    "status": 422,
+    "detail": "validation error"
+  },
+  {
+    "case": "NaN value",
+    "expected": "422 rejected",
+    "status": 422,
+    "detail": "validation error"
+  },
+  {
+    "case": "Extreme outlier (V1 = 1,000)",
+    "expected": "200 scored + warning",
+    "status": 200,
+    "detail": [
+      "1 feature(s) outside the training range"
+    ]
+  },
+  {
+    "case": "Extreme amount (1e9)",
+    "expected": "200 scored + warning",
+    "status": 200,
+    "detail": [
+      "1 feature(s) outside the training range"
+    ]
+  },
+  {
+    "case": "Amount = 0",
+    "expected": "200 scored",
+    "status": 200,
+    "detail": []
+  },
+  {
+    "case": "Empty JSON object",
+    "expected": "422 rejected",
+    "status": 422,
+    "detail": "validation error"
+  },
+  {
+    "case": "Invalid JSON body",
+    "expected": "422 rejected",
+    "status": 422,
+    "detail": "validation error"
+  },
+  {
+    "case": "Main model fails",
+    "expected": "200 via fallback model",
+    "status": 200,
+    "detail": "logistic_regression_fallback"
+  },
+  {
+    "case": "Both models fail",
+    "expected": "503 clear error",
+    "status": 503,
+    "detail": "Scoring is temporarily unavailable."
+  },
+  {
+    "case": "GET /health",
+    "expected": "200",
+    "status": 200,
+    "detail": "ok"
+  },
+  {
+    "case": "Batch: 6 rows, 3 bad (NaN, negative, inf)",
+    "expected": "3 flagged, 3 scored",
+    "status": "n/a",
+    "detail": "3 flagged, 3 scored"
+  }
+]

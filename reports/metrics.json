@@ -1,0 +1,72 @@
+{
+  "dummy_all_legit": {
+    "threshold": 0.5,
+    "pr_auc": 0.0016682722808336662,
+    "roc_auc": 0.5,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "recall_at_precision_90": 0.0,
+    "accuracy": 0.9983317277191663,
+    "tn": 42488,
+    "fp": 0,
+    "fn": 71,
+    "tp": 0
+  },
+  "logreg_default_threshold": {
+    "threshold": 0.5,
+    "pr_auc": 0.6802478488063453,
+    "roc_auc": 0.9575316709142068,
+    "precision": 0.05545774647887324,
+    "recall": 0.8873239436619719,
+    "f1": 0.1043910521955261,
+    "recall_at_precision_90": 0.0,
+    "accuracy": 0.9745999671044903,
+    "tn": 41415,
+    "fp": 1073,
+    "fn": 8,
+    "tp": 63
+  },
+  "logreg_tuned_threshold": {
+    "threshold": 0.9999910141326449,
+    "pr_auc": 0.6802478488063453,
+    "roc_auc": 0.9575316709142068,
+    "precision": 0.7971014492753623,
+    "recall": 0.7746478873239436,
+    "f1": 0.7857142857142857,
+    "recall_at_precision_90": 0.0,
+    "accuracy": 0.9992950962193661,
+    "tn": 42474,
+    "fp": 14,
+    "fn": 16,
+    "tp": 55
+  },
+  "lightgbm_default_threshold": {
+    "threshold": 0.5,
+    "pr_auc": 0.8124250160121502,
+    "roc_auc": 0.9709256764461747,
+    "precision": 0.9137931034482759,
+    "recall": 0.7464788732394366,
+    "f1": 0.8217054263565892,
+    "recall_at_precision_90": 0.7746478873239436,
+    "accuracy": 0.9994595737681806,
+    "tn": 42483,
+    "fp": 5,
+    "fn": 18,
+    "tp": 53
+  },
+  "lightgbm_tuned_threshold": {
+    "threshold": 0.4441889075791258,
+    "pr_auc": 0.8124250160121502,
+    "roc_auc": 0.9709256764461747,
+    "precision": 0.8870967741935484,
+    "recall": 0.7746478873239436,
+    "f1": 0.8270676691729323,
+    "recall_at_precision_90": 0.7746478873239436,
+    "accuracy": 0.9994595737681806,
+    "tn": 42481,
+    "fp": 7,
+    "fn": 16,
+    "tp": 55
+  }
+}

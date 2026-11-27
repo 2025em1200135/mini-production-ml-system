@@ -1,0 +1,130 @@
+[
+  {
+    "num_leaves": 7,
+    "min_child_samples": 50,
+    "class_weight": "none",
+    "scale_pos_weight": 1.0,
+    "trees_used": 446,
+    "val_pr_auc": 0.8474
+  },
+  {
+    "num_leaves": 7,
+    "min_child_samples": 50,
+    "class_weight": "mild",
+    "scale_pos_weight": 5.0,
+    "trees_used": 993,
+    "val_pr_auc": 0.837
+  },
+  {
+    "num_leaves": 7,
+    "min_child_samples": 50,
+    "class_weight": "sqrt",
+    "scale_pos_weight": 24.5,
+    "trees_used": 377,
+    "val_pr_auc": 0.8254
+  },
+  {
+    "num_leaves": 7,
+    "min_child_samples": 50,
+    "class_weight": "full",
+    "scale_pos_weight": 599.0,
+    "trees_used": 10,
+    "val_pr_auc": 0.348
+  },
+  {
+    "num_leaves": 7,
+    "min_child_samples": 100,
+    "class_weight": "none",
+    "scale_pos_weight": 1.0,
+    "trees_used": 452,
+    "val_pr_auc": 0.8461
+  },
+  {
+    "num_leaves": 7,
+    "min_child_samples": 100,
+    "class_weight": "mild",
+    "scale_pos_weight": 5.0,
+    "trees_used": 977,
+    "val_pr_auc": 0.8254
+  },
+  {
+    "num_leaves": 7,
+    "min_child_samples": 100,
+    "class_weight": "sqrt",
+    "scale_pos_weight": 24.5,
+    "trees_used": 383,
+    "val_pr_auc": 0.8294
+  },
+  {
+    "num_leaves": 7,
+    "min_child_samples": 100,
+    "class_weight": "full",
+    "scale_pos_weight": 599.0,
+    "trees_used": 994,
+    "val_pr_auc": 0.7724
+  },
+  {
+    "num_leaves": 15,
+    "min_child_samples": 50,
+    "class_weight": "none",
+    "scale_pos_weight": 1.0,
+    "trees_used": 286,
+    "val_pr_auc": 0.8462
+  },
+  {
+    "num_leaves": 15,
+    "min_child_samples": 50,
+    "class_weight": "mild",
+    "scale_pos_weight": 5.0,
+    "trees_used": 955,
+    "val_pr_auc": 0.8367
+  },
+  {
+    "num_leaves": 15,
+    "min_child_samples": 50,
+    "class_weight": "sqrt",
+    "scale_pos_weight": 24.5,
+    "trees_used": 996,
+    "val_pr_auc": 0.8397
+  },
+  {
+    "num_leaves": 15,
+    "min_child_samples": 50,
+    "class_weight": "full",
+    "scale_pos_weight": 599.0,
+    "trees_used": 997,
+    "val_pr_auc": 0.7913
+  },
+  {
+    "num_leaves": 15,
+    "min_child_samples": 100,
+    "class_weight": "none",
+    "scale_pos_weight": 1.0,
+    "trees_used": 282,
+    "val_pr_auc": 0.8465
+  },
+  {
+    "num_leaves": 15,
+    "min_child_samples": 100,
+    "class_weight": "mild",
+    "scale_pos_weight": 5.0,
+    "trees_used": 997,
+    "val_pr_auc": 0.8225
+  },
+  {
+    "num_leaves": 15,
+    "min_child_samples": 100,
+    "class_weight": "sqrt",
+    "scale_pos_weight": 24.5,
+    "trees_used": 150,
+    "val_pr_auc": 0.8214
+  },
+  {
+    "num_leaves": 15,
+    "min_child_samples": 100,
+    "class_weight": "full",
+    "scale_pos_weight": 599.0,
+    "trees_used": 600,
+    "val_pr_auc": 0.8239
+  }
+]

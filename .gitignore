@@ -1,0 +1,33 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and test files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Downloaded dataset and processed data
+data/creditcard.csv
+data/processed/
+notebooks/data/creditcard_clean.csv
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+credentials.json
+*secret*
+*token*
+
+# Log files
+*.log
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# IDE and operating system files
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,43 @@
+{
+  "api": {
+    "sequential": {
+      "requests": 2000,
+      "errors": 0,
+      "requests_per_sec": 118.1,
+      "mean_ms": 8.47,
+      "p50_ms": 8.05,
+      "p95_ms": 10.94,
+      "p99_ms": 12.91,
+      "max_ms": 32.12
+    },
+    "concurrent_8_clients": {
+      "requests": 2000,
+      "errors": 0,
+      "requests_per_sec": 115.1,
+      "mean_ms": 68.9,
+      "p50_ms": 67.28,
+      "p95_ms": 103.12,
+      "p99_ms": 125.99,
+      "max_ms": 178.43
+    }
+  },
+  "batch_in_memory": {
+    "rows_1000": {
+      "seconds": 0.015,
+      "records_per_sec": 67738
+    },
+    "rows_10000": {
+      "seconds": 0.102,
+      "records_per_sec": 97699
+    },
+    "rows_42559": {
+      "seconds": 0.415,
+      "records_per_sec": 102559
+    }
+  },
+  "batch_cli_end_to_end": {
+    "rows": 42559,
+    "seconds_incl_startup": 1.84,
+    "records_per_sec": 23154
+  }
+}

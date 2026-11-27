@@ -1,0 +1,41 @@
+{
+  "A_holdout_test": {
+    "features_alert": 0,
+    "features_warning": 0,
+    "max_psi": 0.002781950982548297,
+    "max_ks": 0.01942159825183859,
+    "top_features": {
+      "V19": 0.003,
+      "V1": 0.002,
+      "V7": 0.002,
+      "V11": 0.002,
+      "V2": 0.002
+    }
+  },
+  "B_simulated_shift": {
+    "features_alert": 3,
+    "features_warning": 0,
+    "max_psi": 2.3323047933404535,
+    "max_ks": 0.5685063370849879,
+    "top_features": {
+      "V17": 2.332,
+      "V14": 1.593,
+      "Amount": 0.321,
+      "V19": 0.003,
+      "V1": 0.002
+    }
+  },
+  "C_late_vs_early_half": {
+    "features_alert": 8,
+    "features_warning": 7,
+    "max_psi": 1.4302214283681551,
+    "max_ks": 0.5112820115181549,
+    "top_features": {
+      "V1": 1.43,
+      "V3": 1.385,
+      "V28": 1.019,
+      "V25": 0.429,
+      "V15": 0.381
+    }
+  }
+}
